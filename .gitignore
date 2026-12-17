@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+gender_submission.csv
+test.csv
+train.csv
+titanic-competition-w-tensorflow-decision-forests.ipynb
